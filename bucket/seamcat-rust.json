@@ -1,0 +1,31 @@
+{
+    "version": "0.1.0",
+    "description": "SEAMCAT Monte Carlo interference study server (unofficial Rust port)",
+    "homepage": "https://github.com/itthipatA/seamcat-rust",
+    "license": "SEE LICENSE IN README.md",
+    "url": "https://github.com/itthipatA/seamcat-rust-releases/releases/download/v0.1.0/seamcat-rust-v0.1.0-windows-x64.zip",
+    "bin": [
+        "bin/seamcat-rust.cmd",
+        "bin/seamcat-rust.ps1"
+    ],
+    "persist": [
+        "workspace"
+    ],
+    "shortcuts": [
+        [
+            "bin/seamcat-rust.cmd",
+            "SEAMCAT Rust"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/itthipatA/seamcat-rust-releases/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v(.*)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/itthipatA/seamcat-rust-releases/releases/download/v$version/seamcat-rust-v$version-windows-x64.zip",
+        "hash": {
+            "url": "https://github.com/itthipatA/seamcat-rust-releases/releases/download/v$version/seamcat-rust-v$version-windows-x64.zip.sha256"
+        }
+    }
+}
