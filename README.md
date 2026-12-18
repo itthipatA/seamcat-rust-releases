@@ -32,4 +32,15 @@ and run `bin/seamcat-rust` (macOS/Linux) or `bin\seamcat-rust.cmd`
 (Windows). Put your own `.sws` scenario files in the `workspace/` folder
 next to the binary; updates never touch that folder.
 
+
+### First launch on macOS (zip download)
+
+macOS tags files downloaded from a browser and may show a warning the
+first time. Double-click **`SEAMCAT.command`** at the top of the unzipped
+folder instead of the binary inside `bin/` — on first run it clears that
+tag for you and opens the program. If macOS still blocks the `.command`
+file itself, right-click it once and choose **Open**, then double-click
+freely from then on. (Installing via Homebrew above never shows this
+warning.)
+
 Stop the server with Ctrl-C. Port: `SEAMCAT_PORT` (default 8791).
