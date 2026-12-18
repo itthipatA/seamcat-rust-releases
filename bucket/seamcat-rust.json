@@ -27,5 +27,6 @@
         "hash": {
             "url": "https://github.com/itthipatA/seamcat-rust-releases/releases/download/v$version/seamcat-rust-v$version-windows-x64.zip.sha256"
         }
-    }
+    },
+    "hash": "bd3f6d7b53d6771d97f7a91dd41d4a5bc8a6ecfb63ae40c2e9e58e8eaaab2ef6"
 }
